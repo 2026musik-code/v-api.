@@ -1,0 +1,6 @@
+{
+  "name": "NVIDIA AI Chat Sandbox",
+  "description": "NVIDIA AI inference network chat sandbox and models inventory powered by Cloudflare Workers and Hono.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
